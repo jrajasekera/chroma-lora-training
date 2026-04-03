@@ -1,0 +1,19 @@
+name: chroma-lora-training
+version: 1.0.0
+author: jrajasekera
+license: MIT
+tags:
+  - chroma
+  - lora
+  - fine-tuning
+  - image-generation
+  - ai-toolkit
+  - diffusion
+  - machine-learning
+dependencies:
+  required:
+    - torch>=2.6.0
+    - torchvision>=0.21.0
+    - bitsandbytes
+  recommended:
+    - imagemagick
